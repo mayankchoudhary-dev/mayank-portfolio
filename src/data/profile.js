@@ -1,4 +1,3 @@
-
 export const profile = {
   firstName: 'Mayank',
   lastName: 'Choudhary',
@@ -11,16 +10,17 @@ export const profile = {
 
   specialization: [
     'Data Analytics',
+    'Business Intelligence',
     'Python',
     'SQL',
     'Data Engineering',
   ],
 
   introduction:
-    'I am a Data Analyst focused on transforming raw data into meaningful insights through Python, SQL, data processing, and analytical problem-solving.',
+    'I am a Data Analyst with hands-on experience in CRM analytics, e-commerce data analysis, business intelligence, and data engineering. I transform raw data into meaningful insights that support better business decisions.',
 
   about:
-    'I am a Data Analyst with a Bachelor of Computer Applications degree from Medi-Caps University. My work focuses on data analysis, database management, data cleaning, transformation, and building reliable data pipelines. I enjoy solving real-world data problems and continuously expanding my technical knowledge.',
+    'I am a Data Analyst at CodeMitra Technologies and a Bachelor of Computer Applications graduate from Medi-Caps University. My work focuses on CRM analytics, e-commerce data analysis, data visualization, database management, and building reliable ETL pipelines. I enjoy solving real-world business problems through data and continuously expanding my technical knowledge.',
 
   email: 'mayankchoudhary8558@gmail.com',
 
@@ -34,6 +34,7 @@ export const profile = {
     degree: 'Bachelor of Computer Applications',
     shortDegree: 'BCA',
     university: 'Medi-Caps University',
+    startYear: 2023,
     graduationYear: 2026,
   },
 
@@ -52,14 +53,14 @@ export const profile = {
   },
 
   assets: {
-    profileImage: null,
-    resume: null,
+    profileImage: '/images/profile/mayank-choudhary.png',
+    resume: '/documents/mayank-choudhary-resume.pdf',
   },
 
   website: {
     name: 'Mayank Choudhary | Data Analyst',
     domain: null,
     description:
-      'Explore the professional portfolio of Mayank Choudhary, a Data Analyst specializing in Python, SQL, PostgreSQL, data analytics, and ETL pipelines.',
+      'Explore the professional portfolio of Mayank Choudhary, a Data Analyst specializing in Python, SQL, Power BI, PostgreSQL, business analytics, and ETL pipelines.',
   },
 }

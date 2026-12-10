@@ -1,4 +1,3 @@
-
 export const experience = [
   {
     id: 'codemitra-technologies',
@@ -15,11 +14,22 @@ export const experience = [
     current: true,
 
     description:
-      'Currently working as a Data Analyst at CodeMitra Technologies.',
+      'Working on CRM and AI-based analytics projects, data processing, visualization, and analytical reporting.',
 
-    responsibilities: [],
+    responsibilities: [
+      'Work on CRM and AI-based analytics projects.',
+      'Process and analyze data using Python, Pandas, and NumPy.',
+      'Create data visualizations using Matplotlib.',
+      'Support analytical reporting and business insights.',
+    ],
 
-    technologies: [],
+    technologies: [
+      'Python',
+      'Pandas',
+      'NumPy',
+      'Matplotlib',
+      'Data Analytics',
+    ],
 
     companyLogo: null,
     companyWebsite: null,
@@ -33,18 +43,29 @@ export const experience = [
     employmentType: 'Internship',
     location: null,
 
-    startDate: null,
-    endDate: null,
+    startDate: 'May 2026',
+    endDate: 'July 2026',
     duration: '3 Months',
 
     current: false,
 
     description:
-      'Completed a three-month internship in Data Analytics at Bright Hub Pvt. Ltd.',
+      'Completed a data analytics internship focused on Power BI, dashboard development, and business data analysis.',
 
-    responsibilities: [],
+    responsibilities: [
+      'Developed Power BI dashboards and reports.',
+      'Analyzed business data and key performance indicators.',
+      'Prepared and transformed data using Excel and Power Query.',
+      'Used DAX to support interactive analytical visualizations.',
+    ],
 
-    technologies: [],
+    technologies: [
+      'Power BI',
+      'Microsoft Excel',
+      'Power Query',
+      'DAX',
+      'Business Intelligence',
+    ],
 
     companyLogo: null,
     companyWebsite: null,
@@ -65,15 +86,21 @@ export const experience = [
     current: false,
 
     description:
-      'Worked on website analytics, user data analysis, and e-commerce order data analysis.',
+      'Worked on e-commerce website analytics, customer behavior, sales performance, and order data analysis.',
 
     responsibilities: [
-      'Website data analysis',
-      'User data analysis',
-      'E-commerce order data analysis',
+      'Analyzed customer, user, and order data.',
+      'Evaluated sales performance and customer behavior.',
+      'Explored e-commerce order patterns.',
+      'Generated insights to support business decisions.',
     ],
 
-    technologies: [],
+    technologies: [
+      'Python',
+      'SQL',
+      'Microsoft Excel',
+      'E-commerce Analytics',
+    ],
 
     companyLogo: null,
     companyWebsite: 'https://fhotic.com/',

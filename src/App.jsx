@@ -1,122 +1,111 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  useParams,
+} from 'react-router-dom'
 
-function App() {
-  const [count, setCount] = useState(0)
+import MainLayout from './layouts/MainLayout'
+import Home from './pages/Home'
+import NotFound from './pages/NotFound'
+import PagePlaceholder from './components/PagePlaceholder'
+import { getProjectBySlug } from './data/projects'
+
+function ProjectDetailsPlaceholder() {
+  const { slug } = useParams()
+  const project = getProjectBySlug(slug)
+
+  if (!project) {
+    return <NotFound />
+  }
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+    <PagePlaceholder
+      title={project.title}
+      description={project.description}
+    />
   )
 }
 
-export default App
+const pages = [
+  {
+    path: 'about',
+    title: 'About Me',
+    description:
+      'Learn more about my background, education and professional journey.',
+  },
+  {
+    path: 'skills',
+    title: 'Technical Skills',
+    description:
+      'Explore my skills in data analytics, programming and data engineering.',
+  },
+  {
+    path: 'projects',
+    title: 'My Projects',
+    description:
+      'Explore my data analytics and data engineering projects.',
+  },
+  {
+    path: 'experience',
+    title: 'Professional Experience',
+    description:
+      'Discover my professional work experience and internship journey.',
+  },
+  {
+    path: 'resume',
+    title: 'My Resume',
+    description:
+      'Explore my professional qualifications and career background.',
+  },
+  {
+    path: 'contact',
+    title: 'Contact Me',
+    description:
+      'Connect with me for professional opportunities and collaborations.',
+  },
+  {
+    path: 'certifications',
+    title: 'Certifications',
+    description:
+      'Explore my professional learning and certifications.',
+  },
+  {
+    path: 'blog',
+    title: 'Blog',
+    description:
+      'Insights and articles about data analytics and technology.',
+  },
+]
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route element={<MainLayout />}>
+          <Route index element={<Home />} />
+
+          {pages.map((page) => (
+            <Route
+              key={page.path}
+              path={page.path}
+              element={
+                <PagePlaceholder
+                  title={page.title}
+                  description={page.description}
+                />
+              }
+            />
+          ))}
+
+          <Route
+            path="projects/:slug"
+            element={<ProjectDetailsPlaceholder />}
+          />
+
+          <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  )
+}

@@ -1,4 +1,3 @@
-
 export const skillCategories = [
   {
     id: 'programming',
@@ -16,13 +15,16 @@ export const skillCategories = [
     id: 'data-analysis',
     title: 'Data Analysis',
     icon: 'ChartNoAxesCombined',
-    description: 'Exploring and processing structured data.',
+    description: 'Exploring, cleaning, and analyzing structured data.',
 
     skills: [
       { name: 'Pandas' },
       { name: 'NumPy' },
       { name: 'Data Analysis' },
       { name: 'Data Cleaning' },
+      { name: 'Data Transformation' },
+      { name: 'Data Validation' },
+      { name: 'Exploratory Data Analysis' },
     ],
   },
 
@@ -30,31 +32,34 @@ export const skillCategories = [
     id: 'database',
     title: 'Database Management',
     icon: 'Database',
-    description: 'Working with relational databases and SQL.',
+    description: 'Working with relational databases and analytical SQL.',
 
     skills: [
       { name: 'PostgreSQL' },
-      { name: 'SQL Querying' },
+      { name: 'BigQuery' },
+      { name: 'pgAdmin' },
+      { name: 'SQL Joins' },
+      { name: 'Subqueries' },
+      { name: 'Window Functions' },
+      { name: 'Aggregations' },
       { name: 'Database Management' },
     ],
   },
 
   {
     id: 'visualization',
-    title: 'Data Visualization',
+    title: 'Business Intelligence & Visualization',
     icon: 'ChartColumn',
-    description: 'Communicating insights through visual analysis.',
+    description: 'Communicating business insights through dashboards and visual analysis.',
 
     skills: [
+      { name: 'Power BI' },
+      { name: 'DAX' },
+      { name: 'Power Query' },
+      { name: 'Tableau' },
+      { name: 'Microsoft Excel' },
       { name: 'Matplotlib' },
-      {
-        name: 'Power BI',
-        level: 'Currently Learning',
-      },
-      {
-        name: 'Microsoft Excel',
-        level: 'Basic',
-      },
+      { name: 'Dashboard Development' },
     ],
   },
 
@@ -62,7 +67,7 @@ export const skillCategories = [
     id: 'data-engineering',
     title: 'Data Engineering',
     icon: 'Workflow',
-    description: 'Building structured data processing workflows.',
+    description: 'Building structured and reliable data processing workflows.',
 
     skills: [
       { name: 'PySpark' },
@@ -70,6 +75,9 @@ export const skillCategories = [
       { name: 'Data Transformation' },
       { name: 'Incremental Data Loading' },
       { name: 'Parquet' },
+      { name: 'UPSERT Operations' },
+      { name: 'REST APIs' },
+      { name: 'JSON' },
     ],
   },
 
@@ -77,18 +85,19 @@ export const skillCategories = [
     id: 'cloud-tools',
     title: 'Cloud & Developer Tools',
     icon: 'Cloud',
-    description: 'Development tools and cloud fundamentals.',
+    description: 'Development tools and cloud computing fundamentals.',
 
     skills: [
-      {
-        name: 'AWS',
-        level: 'Fundamentals',
-      },
+      { name: 'AWS', level: 'Fundamentals' },
+      { name: 'AWS S3' },
+      { name: 'AWS IAM' },
+      { name: 'AWS EC2' },
+      { name: 'AWS RDS' },
+      { name: 'AWS Glue' },
       { name: 'Git' },
       { name: 'GitHub' },
       { name: 'Linux' },
-      { name: 'REST APIs' },
-      { name: 'JSON' },
+      { name: 'Bash' },
     ],
   },
 ]
@@ -96,8 +105,10 @@ export const skillCategories = [
 export const featuredSkills = [
   'Python',
   'SQL',
+  'Power BI',
   'PostgreSQL',
   'Pandas',
   'PySpark',
+  'Microsoft Excel',
   'ETL Pipelines',
 ]

@@ -59,7 +59,9 @@ export const projects = [
     image: null,
     screenshots: [],
     codeExamples: [],
-    results: [],
+    results: [
+  'Processed 10,000+ records through data cleaning, transformation, and validation.',
+],
   },
 
   {
