@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mayankchoudhary.onrender.com/sitemap.xml

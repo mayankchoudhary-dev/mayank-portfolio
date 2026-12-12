@@ -7,7 +7,7 @@ export const siteConfig = {
 
   author: 'Mayank Choudhary',
 
-  url: '',
+  url: 'https://mayankchoudhary.onrender.com',
 
   language: 'en-IN',
 

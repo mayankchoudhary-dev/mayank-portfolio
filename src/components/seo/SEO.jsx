@@ -4,7 +4,8 @@ export default function SEO({
   title,
   description = siteConfig.description,
   path = '/',
-  image,
+
+  image = '/images/profile/mayank-choudhary.webp',
   noIndex = false,
 }) {
   const pageTitle = title
