@@ -1,54 +1,124 @@
+import CustomCursor from './components/animations/CustomCursor'
+import ScrollReveal from './components/animations/ScrollReveal'
+import CinematicIntro from './components/animations/CinematicIntro'
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import MainLayout from './layouts/MainLayout'
+import RouteSEO from './components/seo/RouteSEO'
+
 import Home from './pages/Home'
-import About from './pages/About'
-import Skills from './pages/Skills'
-import Experience from './pages/Experience'
-import Certifications from './pages/Certifications'
-import Projects from './pages/Projects'
-import ProjectDetails from './pages/ProjectDetails'
-import NotFound from './pages/NotFound'
-import PagePlaceholder from './components/PagePlaceholder'
+
+const About = lazy(() => import('./pages/About'))
+const Skills = lazy(() => import('./pages/Skills'))
+const Experience = lazy(() => import('./pages/Experience'))
+const Certifications = lazy(() => import('./pages/Certifications'))
+const Projects = lazy(() => import('./pages/Projects'))
+const ProjectDetails = lazy(() => import('./pages/ProjectDetails'))
+const Resume = lazy(() => import('./pages/Resume'))
+const Contact = lazy(() => import('./pages/Contact'))
+const Blog = lazy(() => import('./pages/Blog'))
+const Books = lazy(() => import('./pages/Books'))
+const NotFound = lazy(() => import('./pages/NotFound'))
+
+function PageLoader() {
+  return (
+    <div
+      role="status"
+      className="flex min-h-[60vh] flex-col items-center justify-center gap-5"
+    >
+      <div
+        aria-hidden="true"
+        className="h-12 w-12 animate-spin rounded-full border-4 border-[var(--border)] border-t-brand-orange motion-reduce:animate-none"
+      />
+
+      <p className="text-sm text-[var(--text-secondary)]">
+        Loading page...
+      </p>
+    </div>
+  )
+}
+
+function LazyPage({ children }) {
+  return (
+    <Suspense fallback={<PageLoader />}>
+      {children}
+    </Suspense>
+  )
+}
 
 export default function App() {
   return (
     <BrowserRouter>
+
+      <RouteSEO />
+
       <Routes>
         <Route element={<MainLayout />}>
+
           <Route index element={<Home />} />
 
-          <Route path="about" element={<About />} />
-          <Route path="skills" element={<Skills />} />
-          <Route path="experience" element={<Experience />} />
-          <Route path="certifications" element={<Certifications />} />
-          <Route path="projects" element={<Projects />} />
-          <Route path="projects/:slug" element={<ProjectDetails />} />
+          <Route
+            path="about"
+            element={<LazyPage><About /></LazyPage>}
+          />
 
-          <Route path="resume" element={
-            <PagePlaceholder
-              title="My Resume"
-              description="Explore my professional qualifications and career background."
-            />
-          } />
+          <Route
+            path="skills"
+            element={<LazyPage><Skills /></LazyPage>}
+          />
 
-          <Route path="contact" element={
-            <PagePlaceholder
-              title="Contact Me"
-              description="Connect with me for professional opportunities and collaborations."
-            />
-          } />
+          <Route
+            path="experience"
+            element={<LazyPage><Experience /></LazyPage>}
+          />
 
-          <Route path="blog" element={
-            <PagePlaceholder
-              title="Blog"
-              description="Insights and articles about data analytics and technology."
-            />
-          } />
+          <Route
+            path="certifications"
+            element={<LazyPage><Certifications /></LazyPage>}
+          />
 
-          <Route path="*" element={<NotFound />} />
+          <Route
+            path="projects"
+            element={<LazyPage><Projects /></LazyPage>}
+          />
+
+          <Route
+            path="projects/:slug"
+            element={<LazyPage><ProjectDetails /></LazyPage>}
+          />
+
+          <Route
+            path="resume"
+            element={<LazyPage><Resume /></LazyPage>}
+          />
+
+          <Route
+            path="contact"
+            element={<LazyPage><Contact /></LazyPage>}
+          />
+
+          <Route
+            path="blog"
+            element={<LazyPage><Blog /></LazyPage>}
+          />
+
+          <Route
+            path="books"
+            element={<LazyPage><Books /></LazyPage>}
+          />
+
+          <Route
+            path="*"
+            element={<LazyPage><NotFound /></LazyPage>}
+          />
+
         </Route>
       </Routes>
+
+      <CinematicIntro />
+      <ScrollReveal />
+      <CustomCursor />
     </BrowserRouter>
   )
 }

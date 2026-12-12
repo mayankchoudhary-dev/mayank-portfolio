@@ -1,16 +1,94 @@
-# React + Vite
+# Mayank Choudhary — Data Analyst Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive professional portfolio showcasing my
+experience, technical skills, analytical projects,
+certifications, achievements and personal development.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am a Data Analyst based in Indore, India, with interests
+in data analytics, business intelligence, data visualization
+and data engineering.
 
-## React Compiler
+## Portfolio Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Cinematic introduction
+- Animated professional portrait
+- Interactive project flip cards
+- Professional experience timeline
+- Technical skills showcase
+- Certifications and achievements
+- Articulation and Impact
+- The Knowledge Shelf
+- Resume viewer and download
+- Professional contact section
+- Light and dark themes
+- Custom animated cursor
+- Scroll reveal animations
+- Responsive design
+- Route-level code splitting
+- Optimized WebP images
+- Page-specific SEO metadata
 
-## Expanding the Oxlint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development and production build |
+| Tailwind CSS | Responsive styling |
+| React Router | Client-side navigation |
+| Framer Motion | Animations |
+| Lucide React | Icons |
+| JavaScript | Application logic |
+| Sharp | Image optimization |
+| Git | Version control |
+
+## Local Development
+
+Clone the repository and install dependencies.
+
+    npm install
+
+Start the development server.
+
+    npm run dev
+
+Run code quality checks.
+
+    npm run lint
+
+Create a production build.
+
+    npm run build
+
+Preview the production build.
+
+    npm run preview
+
+## Project Structure
+
+    src/
+      components/
+      config/
+      data/
+      hooks/
+      pages/
+    public/
+      images/
+      documents/
+
+## Professional Profiles
+
+- GitHub: https://github.com/mayankchoudhary-dev
+- LinkedIn: https://www.linkedin.com/in/mayank-choudhary18
+
+## Author
+
+Mayank Choudhary — Data Analyst
+
+## Usage
+
+This repository contains my personal professional portfolio.
+Personal photographs, certificates and resume documents
+must not be reused without appropriate permission.

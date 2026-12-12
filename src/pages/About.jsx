@@ -3,6 +3,7 @@ import { GraduationCap, BriefcaseBusiness, MapPin, Download, ArrowRight } from '
 import { profile } from '../data/profile'
 import { experience } from '../data/experience'
 import { projects } from '../data/projects'
+import ArticulationSection from '../components/articulation/ArticulationSection'
 import { PageHeader, Panel, Tags, PageCTA } from '../components/ProfessionalUI'
 
 export default function About() {
@@ -87,6 +88,8 @@ export default function About() {
           <p className="mt-3 text-[var(--text-muted)]">{profile.currentEmployment.startDate} – Present</p>
         </Panel>
       </section>
+
+      <ArticulationSection />
 
       <PageCTA title="Explore my professional journey"
         description="Learn more about my experience and practical responsibilities."

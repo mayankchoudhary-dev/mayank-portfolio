@@ -1,15 +1,18 @@
+import LanguageSelector from './LanguageSelector'
+import { useTranslation } from 'react-i18next'
 import { useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { Menu, X, ArrowUpRight } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 
 import ThemeToggle from './ThemeToggle'
 import { profile } from '../data/profile'
 import {
   navigationLinks,
-  resumeLink,
+
 } from '../data/navigation'
 
 export default function Navbar({ theme, toggleTheme }) {
+  const { t } = useTranslation()
   const [openPath, setOpenPath] = useState(null)
   const { pathname } = useLocation()
 
@@ -36,7 +39,7 @@ export default function Navbar({ theme, toggleTheme }) {
       <nav
         aria-label="Main navigation"
         className="
-          site-container flex
+          site-container portfolio-navbar flex
           h-[var(--navbar-height)]
           items-center justify-between gap-6
         "
@@ -53,7 +56,7 @@ export default function Navbar({ theme, toggleTheme }) {
           {profile.initials}.
         </Link>
 
-        <div className="hidden items-center gap-7 lg:flex">
+        <div className="portfolio-nav-links hidden items-center gap-7 lg:flex">
           {navigationLinks.map((link) => (
             <NavLink
               key={link.path}
@@ -61,33 +64,19 @@ export default function Navbar({ theme, toggleTheme }) {
               end={link.path === '/'}
               className={linkClass}
             >
-              {link.label}
+              {t(link.label)}
             </NavLink>
           ))}
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="portfolio-nav-actions flex items-center gap-3">
+          <LanguageSelector />
           <ThemeToggle
             theme={theme}
             toggleTheme={toggleTheme}
           />
 
-          <Link
-            to={resumeLink.path}
-            className="
-              hidden items-center gap-2
-              rounded-xl px-5 py-3
-              text-sm font-semibold text-white
-              transition-opacity hover:opacity-90
-              sm:inline-flex
-            "
-            style={{
-              background: 'var(--brand-gradient)',
-            }}
-          >
-            {resumeLink.label}
-            <ArrowUpRight size={16} aria-hidden="true" />
-          </Link>
+          
 
           <button
             type="button"
@@ -140,26 +129,11 @@ export default function Navbar({ theme, toggleTheme }) {
                   }`
                 }
               >
-                {link.label}
+                {t(link.label)}
               </NavLink>
             ))}
 
-            <Link
-              to={resumeLink.path}
-              onClick={closeMenu}
-              className="
-                mt-2 flex items-center
-                justify-center gap-2 rounded-xl
-                px-5 py-3 text-sm
-                font-semibold text-white
-              "
-              style={{
-                background: 'var(--brand-gradient)',
-              }}
-            >
-              View Resume
-              <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
+            
           </div>
         </div>
       )}

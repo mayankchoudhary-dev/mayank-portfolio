@@ -1,24 +1,56 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Dependencies
+node_modules/
 
-node_modules
-dist
-dist-ssr
+# Production builds
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
 *.local
 
-# Editor directories and files
+# Deployment
+.vercel/
+
+# Editor files
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# Local backups
+*-backup/
+*.bak
+
+# Temporary development scripts
+/setup-*.cjs
+/configure-*.cjs
+/integrate-*.cjs
+/update-*.cjs
+/optimize-images.cjs
+/add-powerbi-project.cjs
+
+# Local audit reports
+/portfolio-ui-audit.txt
+/portfolio-translation-audit.txt
+/multilingual-fix-backup/
+/full-language-backup/
+
+# Temporary development files
+/*backup*/
+/setup-*.cjs
+/translate-portfolio.cjs
+/*audit*.txt
+

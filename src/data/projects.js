@@ -1,5 +1,58 @@
 
 export const projects = [
+{
+  "id": 6,
+  "slug": "sales-performance-dashboard",
+  "title": "Sales Performance Dashboard",
+  "category": "Business Intelligence",
+  "featured": true,
+  "description": "An interactive Power BI dashboard for analyzing sales performance, profitability, regional trends and customer segments.",
+  "businessProblem": "Understanding sales performance across products, regions and customer segments requires a centralized and interactive reporting solution.",
+  "objectives": [
+    "Monitor overall sales and profitability",
+    "Analyze monthly sales trends",
+    "Compare regional sales performance",
+    "Understand product and customer segments",
+    "Present key business metrics visually"
+  ],
+  "technologies": [
+    "Power BI",
+    "Data Visualization",
+    "Business Intelligence",
+    "Sales Analytics"
+  ],
+  "features": [
+    "Interactive KPI cards",
+    "Monthly sales trend analysis",
+    "Regional performance comparison",
+    "Product category analysis",
+    "Customer segmentation",
+    "Interactive dashboard filters"
+  ],
+  "workflow": [
+    "Review the sales dataset",
+    "Prepare data for analysis",
+    "Define key performance indicators",
+    "Build interactive visualizations",
+    "Analyze sales and profitability trends",
+    "Present findings through a dashboard"
+  ],
+  "github": null,
+  "liveUrl": null,
+  "image": "/images/projects/sales-performance-dashboard.jpeg",
+  "screenshots": [
+    "/images/projects/sales-performance-dashboard.jpeg"
+  ],
+  "codeExamples": [],
+  "results": [
+    "Total sales displayed: 15.12M",
+    "Total profit displayed: 2.89M",
+    "Total orders displayed: 635",
+    "Total quantity displayed: 4K",
+    "Profit margin displayed: 19.11%"
+  ]
+},
+
   {
     id: 1,
     slug: 'ecommerce-data-pipeline',

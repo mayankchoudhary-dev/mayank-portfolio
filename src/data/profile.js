@@ -53,7 +53,7 @@ export const profile = {
   },
 
   assets: {
-    profileImage: '/images/profile/mayank-choudhary.png',
+    profileImage: '/images/profile/mayank-choudhary.webp',
     resume: '/documents/mayank-choudhary-resume.pdf',
   },
 
