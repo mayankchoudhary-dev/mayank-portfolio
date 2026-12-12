@@ -69,7 +69,7 @@ export default function ArticulationSection() {
           >
 
             {item.images.length > 0 && (
-              <div className="grid gap-2 p-3 md:grid-cols-2">
+              <div className="articulation-photo-grid grid gap-2 p-3">
                 {item.images.map((image) => (
                   <a
                     key={image}

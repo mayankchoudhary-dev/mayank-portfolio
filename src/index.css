@@ -971,3 +971,36 @@ html[lang="hi"] {
   outline-offset: 2px;
 }
 
+
+/* ARTICULATION THREE IMAGE GALLERY */
+.articulation-photo-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.articulation-photo-grid > a {
+  min-height: 0;
+}
+
+.articulation-photo-grid img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .articulation-photo-grid {
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: repeat(2, 300px);
+  }
+
+  .articulation-photo-grid > a:first-child {
+    grid-row: span 2;
+  }
+
+  .articulation-photo-grid img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}

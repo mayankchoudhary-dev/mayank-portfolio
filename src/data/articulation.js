@@ -32,7 +32,7 @@ export const articulation = {
         'Innovative Problem Solving',
       ],
 
-      images: ['/images/articulation/chale-chalo-stage.jpeg', '/images/articulation/chale-chalo-presentation.jpeg'],
+      images: ['/images/articulation/chale-chalo-stage.jpeg', '/images/articulation/chale-chalo-presentation.jpeg', '/images/articulation/chale-chalo-event.jpeg'],
     },
   ],
 
