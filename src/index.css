@@ -1004,3 +1004,9 @@ html[lang="hi"] {
     object-fit: cover;
   }
 }
+/* Light cream text cursor */
+input,
+textarea,
+[contenteditable="true"] {
+  caret-color: #F5E6CC;
+}
