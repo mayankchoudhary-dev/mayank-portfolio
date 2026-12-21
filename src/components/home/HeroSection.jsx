@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 import { motion, useReducedMotion } from 'framer-motion'
 import {
-  Download,
+  FileText,
   ArrowRight,
   MapPin,
   Code2,
@@ -99,15 +99,14 @@ export default function HeroSection() {
 
             <div className="mt-8 flex flex-wrap justify-center gap-4 lg:justify-start">
 
-              <a
-                href={profile.assets.resume}
-                download
+              <Link
+                to="/resume"
                 className="inline-flex items-center gap-2 rounded-xl px-6 py-3.5 font-semibold text-[#111827] shadow-lg transition-transform hover:-translate-y-1"
                 style={{ background: 'var(--brand-gradient)' }}
               >
-                <Download size={18} />
-                {t('Download Resume')}
-              </a>
+                <FileText size={18} />
+                {t('View Resume')}
+              </Link>
 
               <Link
                 to="/projects"
